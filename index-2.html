@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flash Peak Championship — Pendaftaran</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#080b14;color:#fff}
+.hero{padding:55px 20px;text-align:center;background:linear-gradient(135deg,#101a3b,#080b14 65%);border-bottom:1px solid #283252}
+.badge{display:inline-block;padding:7px 13px;border:1px solid #5367b8;border-radius:999px;color:#b9c7ff;font-size:12px;font-weight:bold;letter-spacing:1px}
+h1{font-size:42px;margin:18px 0 8px}h1 span{color:#6f8cff}.sub{color:#aeb6ca;max-width:650px;margin:auto;line-height:1.6}
+.container{max-width:900px;margin:30px auto;padding:0 18px}.card{background:#101522;border:1px solid #242d45;border-radius:18px;padding:25px;margin-bottom:20px;box-shadow:0 10px 35px #0005}
+h2{margin-top:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;color:#cbd2e5;font-size:14px;margin-bottom:7px}input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #303a57;background:#090d17;color:#fff;outline:none}
+input:focus,select:focus{border-color:#7187ff}.full{grid-column:1/-1}
+button{width:100%;padding:15px;border:0;border-radius:11px;background:#6f8cff;color:white;font-size:16px;font-weight:bold;cursor:pointer;margin-top:8px}
+button:hover{background:#8499ff}.notice{display:none;padding:14px;border-radius:10px;background:#173b2a;color:#a9f2c4;margin-top:15px}
+.footer{text-align:center;color:#727b91;font-size:13px;padding:25px}
+@media(max-width:650px){h1{font-size:32px}.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="badge">ESPORTS TOURNAMENT</div>
+  <h1>FLASH <span>PEAK</span> CHAMPIONSHIP</h1>
+  <p class="sub">Formulir pendaftaran resmi. Isi data tim dan pemain dengan benar sebelum mengirim pendaftaran.</p>
+</section>
+
+<main class="container">
+<form id="regForm">
+<div class="card">
+<h2>📝 Pendaftaran Tim</h2>
+<div class="grid">
+<div><label>Nama Tim *</label><input name="team" required placeholder=""></div>
+<div><label>Nama Kapten *</label><input name="captain" required placeholder=""></div>
+<div><label>Nomor WhatsApp *</label><input name="wa" type="tel" required placeholder=""></div>
+<div><label>ID Game Kapten *</label><input name="gameid" required placeholder=""></div>
+<div class="full"><label>Divisi / Kategori</label><select name="division"><option>Divisi 1</option><option>Divisi 2</option><option>Open</option></select></div>
+</div>
+</div>
+
+<div class="card">
+<h2>👥 Data Pemain</h2>
+<div class="grid">
+<div><label>Pemain 1 *</label><input name="p1" required placeholder=""></div>
+<div><label>ID Game Pemain 1</label><input name="id1" placeholder=""></div>
+<div><label>Pemain 2 *</label><input name="p2" required placeholder=""></div>
+<div><label>ID Game Pemain 2</label><input name="id2" placeholder=""></div>
+<div><label>Pemain 3 *</label><input name="p3" required placeholder=""></div>
+<div><label>ID Game Pemain 3</label><input name="id3" placeholder=""></div>
+<div><label>Pemain 4 *</label><input name="p4" required placeholder=""></div>
+<div><label>ID Game Pemain 4</label><input name="id4" placeholder=""></div>
+<div><label>Pemain 5 *</label><input name="p5" required placeholder=""></div>
+<div><label>ID Game Pemain 5</label><input name="id5" placeholder=""></div>
+<div class="full"><label>Cadangan (opsional)</label><input name="sub" placeholder=""></div>
+</div>
+</div>
+
+<div class="card">
+<h2>📋 Konfirmasi Pendaftaran</h2>
+<label>Catatan / keterangan</label>
+<input name="note" placeholder="">
+<button type="submit">DAFTAR SEKARANG</button>
+<div id="success" class="notice">✅ Data berhasil dicatat di halaman ini. Untuk menerima data secara online, hubungkan form ini ke Google Forms/Google Sheets atau backend.</div>
+</div>
+</form>
+</main>
+<div class="footer">© 2026 Flash Peak Championship • Official Registration</div>
+<script>
+document.getElementById("regForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("success").style.display="block";
+ window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
